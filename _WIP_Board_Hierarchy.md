@@ -12,3 +12,17 @@ BACKLOG → READY → IN PROGRESS → IN REVIEW → DONE
 Hierarchy
 
 EPIC → USER STORY → TASKS
+
+- EPIC: Take a Quiz
+  - US: Start a Quiz
+    - TASK: Create quiz details page
+    - TASK: Add start quiz action
+    - TASK: Add quiz session state
+  - US: Answer Questions
+    - TASK: Create question component
+    - TASK: Implement answer selection
+    - TASK: Persist selected answer
+  - US: Track Quiz Progress
+    - ...
+  - US: Finish a Quiz
+    - ...
