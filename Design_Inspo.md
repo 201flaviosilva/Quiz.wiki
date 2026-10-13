@@ -1,0 +1,6 @@
+- https://www.figma.com/design/0X8BZMxvcs9CIbA6YgGuVQ/Quiz-Game--Community-?node-id=0-1&p=f&t=r59C9tUjKB3qIjYQ-0
+- https://www.figma.com/design/VFVNzpucT5QeJ1WEoAY31F/Quiz-Mobile-and-Web-App-Design--Community-?node-id=0-1&p=f&t=hcrmMoSPJc4St2RM-0
+- https://www.figma.com/design/uFPkCHXBI5vKG3sa7ogT7j/Quizio-%25E2%2580%2593-Mobile-Quiz-Game-UI-Kit--Preview-?node-id=370-4906&p=f&t=cqreH6Xh1Ph13cIk-0
+- https://www.figma.com/design/jF9bV3RcV10wBSvXCSVRT5/Quiz--Community-?node-id=0-1&p=f&t=AIyhUAn59tQc7EkZ-0
+- https://www.figma.com/design/9JcaFkM1rD76JYXlffGpRx/Quizzo---Quiz-App-UI-Kit--Preview-?node-id=2227-27195&p=f&t=49tx8jH9HbsGgsXi-0
+- https://www.figma.com/design/OMZpi2OjyNEmhjkjTkXiVW/Kids-App---Quiz-Game--Community-?node-id=0-1&p=f&t=5hOkfqOMHYTeeM2K-0
